@@ -1,0 +1,38 @@
+- logo:
+    icon: /icons/your-logo.png
+
+- greeting:
+    text_size: 2xl
+    text: Your Homelab
+
+- datetime:
+    text_size: md
+    format:
+        timeStyle: short
+        dateStyle: short
+        hour12: false
+
+- resources:
+    expanded: false
+    cpu: true 
+    cputemp: true
+    memory: true  
+    uptime: true
+    refresh: 1000
+
+- search:
+    provider: google 
+    focus: true
+    showSearchSuggestions: true
+    target: _parent
+
+# Optional weather widget
+# - openweathermap:
+#     label: Your City
+#     latitude: 40.7128
+#     longitude: -74.0060
+#     timezone: America/New_York
+#     units: metric
+#     cache: 5
+#     format:
+#       maximumFractionDigits: 0

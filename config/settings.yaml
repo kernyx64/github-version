@@ -1,0 +1,66 @@
+# Basic Site Settings
+title: Your Homelab Dashboard
+language: en
+theme: dark
+color: zinc
+target: _self
+headerStyle: boxed
+statusStyle: "dot"
+hideVersion: true
+disableCollapse: true
+useEqualHeights: true
+
+# Site Assets
+base: http://localhost:3000
+favicon: /icons/favicon-small.png
+background:
+    image: /images/background.png
+    blur: md
+    opacity: 65
+    brightness: 50
+
+# Layout Configuration
+layout:
+  # HOME Tab - Service sections
+  Network & Security:
+      style: column
+      tab: HOME
+      icon: mdi-server-network
+  Core:
+      style: column
+      tab: HOME
+      icon: mdi-server
+  Media & Applications:
+      style: column
+      tab: HOME
+      icon: mdi-multimedia
+  Development & Tools:
+      style: column
+      tab: HOME
+      icon: mdi-code-braces
+  Infrastructure:
+      style: column
+      tab: HOME
+      icon: mdi-lan
+  Container Services:
+      style: column
+      tab: HOME
+      icon: mdi-docker
+  Virtual Machines:
+      style: column
+      tab: HOME
+      icon: mdi-monitor
+
+  # STAT Tab - Monitoring sections
+  Infrastructure Stats:
+       style: column
+       tab: STAT
+       icon: mdi-server-network
+  Network Statistics:
+       style: column
+       tab: STAT
+       icon: mdi-network-outline
+  Service Health:
+       style: column
+       tab: STAT
+       icon: mdi-heart-pulse

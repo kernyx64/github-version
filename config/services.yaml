@@ -1,0 +1,214 @@
+# Network & Security
+- Network & Security:
+    - OPNsense Firewall:
+        icon: opnsense.png
+        href: https://192.168.1.1
+        ping: 192.168.1.1
+        description: "Main Firewall | 192.168.1.1"
+
+    - Backup Firewall:
+        icon: firewalla.png
+        href: https://192.168.100.2
+        ping: 192.168.100.2
+        description: "Secondary Firewall | 192.168.100.2"
+
+    - ISP Gateway:
+        icon: freebox-pop.png
+        href: http://192.168.1.254
+        ping: 192.168.1.254
+        description: "Router Gateway | 192.168.1.254"
+
+    - KVM Console:
+        icon: https://cdn-icons-png.flaticon.com/512/2933/2933245.png
+        href: http://192.168.1.23
+        ping: 192.168.1.23
+        description: "KVM over IP | 192.168.1.23"
+
+# Core Infrastructure
+- Core:
+    - TrueNAS Storage:
+        icon: truenas.png
+        href: http://192.168.1.94
+        ping: 192.168.1.94
+        description: "Primary Storage | 192.168.1.94"
+        widget:
+            type: truenas
+            url: http://192.168.1.94
+            username: "your_username"
+            password: "your_password"
+            enablePools: true
+            nasType: scale
+            fields: ["freespace", "totalspace", "pools"]
+
+    - Lab Server:
+        icon: proxmox.png
+        href: http://192.168.1.96:8006
+        ping: 192.168.1.96
+        description: "Proxmox Lab | 192.168.1.96"
+
+    - Mac Mini:
+        icon: https://macmanus.nl/wp-content/uploads/2019/01/mac-mini-2018-icon-1024x1024.png
+        href: http://192.168.1.59
+        ping: 192.168.1.59
+        description: "macOS Host | 192.168.1.59"
+
+    - Gaming PC:
+        icon: windows-11.png
+        href: "#"
+        ping: 192.168.1.209
+        description: "Windows Gaming PC | 192.168.1.209"
+
+# Media & Applications
+- Media & Applications:
+    - Jellyfin:
+        icon: jellyfin.png
+        href: http://192.168.1.94:30013/web/
+        ping: 192.168.1.94:30013
+        description: "Media Server | NAS:30013"
+
+    - Nextcloud:
+        icon: nextcloud.png
+        href: http://192.168.1.94:30027/apps/dashboard/
+        ping: 192.168.1.94:30027
+        description: "Private Cloud | NAS:30027"
+
+    - Immich:
+        icon: immich.png
+        href: http://192.168.1.59:2283
+        ping: 192.168.1.59:2283
+        description: "Photo Manager | Mac Mini VM"
+        widget:
+          type: immich
+          url: http://192.168.1.59:2283
+          key: your_immich_api_key_here
+          version: 2
+
+    - Grafana:
+        icon: grafana.png
+        href: http://192.168.1.94:30037
+        ping: 192.168.1.94:30037
+        description: "Monitoring | NAS:30037"
+
+# Development & Tools
+- Development & Tools:
+    - Gitea:
+        icon: gitea.png
+        href: http://192.168.1.94:30008
+        ping: 192.168.1.94:30008
+        description: "Git Repository | NAS:30008"
+
+    - Draw.io:
+        icon: draw-io.svg
+        href: http://192.168.1.94:30090
+        ping: 192.168.1.94:30090
+        description: "Diagram Editor | NAS:30090"
+
+    - Wiki.js:
+        icon: wikijs.png
+        href: http://192.168.1.94:30244
+        ping: 192.168.1.94:30244
+        description: "Documentation | NAS:30244"
+
+    - Prometheus:
+        icon: prometheus.png
+        href: http://192.168.1.94:9090
+        ping: 192.168.1.94:9090
+        description: "Metrics | NAS:9090"
+
+# Infrastructure Services
+- Infrastructure:
+    - Proxmox Node 1:
+        icon: proxmox.png
+        href: http://192.168.10.20:8006
+        ping: 192.168.10.20
+        description: "Primary Hypervisor"
+        widget:
+            type: proxmox
+            url: https://192.168.10.20:8006
+            username: "api_user@pam!token_name"
+            password: "your_api_token_here"
+            node: "node1"
+            fields: ["vms", "resources.cpu", "resources.mem"]
+
+    - Proxmox Node 2:
+        icon: proxmox.png
+        href: http://192.168.10.21:8006
+        ping: 192.168.10.21
+        description: "Secondary Hypervisor"
+        widget:
+            type: proxmox
+            url: https://192.168.10.21:8006
+            username: "api_user@pam!token_name"
+            password: "your_api_token_here"
+            node: "node2"
+            fields: ["vms", "resources.cpu", "resources.mem"]
+
+    - Backup NAS:
+        icon: synology-dsm.png
+        href: http://192.168.10.31:5000/
+        ping: 192.168.10.31
+        description: "Synology Backup | 192.168.10.31"
+
+    - Windows Server:
+        icon: windows-10.png
+        href: "#"
+        ping: 192.168.10.22
+        description: "Windows Server | 192.168.10.22"
+
+# Container Services
+- Container Services:
+    - Portainer:
+        icon: portainer.png
+        href: https://192.168.10.10:9443/
+        ping: 192.168.10.10:9443
+        description: "Docker Management"
+
+    - n8n Automation:
+        icon: n8n.png
+        href: http://192.168.10.10:5678/
+        ping: 192.168.10.10:5678
+        description: "Workflow Automation"
+
+    - Wake on LAN:
+        icon: https://cdn-icons-png.flaticon.com/512/1828/1828791.png
+        href: http://192.168.10.10:7777
+        ping: 192.168.10.10:7777
+        description: "WOL Service"
+
+    - Raspberry Pi:
+        icon: raspberry-pi.png
+        href: "#"
+        ping: 192.168.10.10
+        description: "Raspberry Pi5 | 192.168.10.10"
+
+# Virtual Machines
+- Virtual Machines:
+    - Home Assistant:
+        icon: home-assistant.png
+        href: http://192.168.12.10:8123/dashboard-dashboard/0
+        ping: 192.168.12.10
+        description: "Home Assistant | VM"
+
+    - Active Directory:
+        icon: windows-10.png
+        href: "#"
+        ping: 192.168.12.5
+        description: "Active Directory | VM"
+
+    - Windows Admin:
+        icon: windows-10.png
+        href: "#"
+        ping: 192.168.1.36
+        description: "Windows 10 Admin | VM"
+
+    - Development Server:
+        icon: debian-linux.png
+        href: "#"
+        ping: 192.168.12.40
+        description: "Development Server | VM"
+
+    - Backup Server:
+        icon: veeam.png
+        href: "#"
+        ping: 192.168.12.30
+        description: "Veeam Backup | VM"
